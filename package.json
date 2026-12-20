@@ -2,7 +2,7 @@
   "name": "git-list-changed-files-action",
   "private": true,
   "description": "List files changed by a push, pull request or merge group, filtered with workflow path patterns.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=24"
